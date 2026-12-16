@@ -1,11 +1,10 @@
-# Peri-Fighter-II
-Peri Fighter II': Paparajote Edition (Spain 261129)
+# Peri Fighter II': Paparajote Edition (Spain 261129)
+Enlace para jugar online o descargar la rom de MAME de [Peri Fighter II': Paparajote Edition (Spain 261129)]([https://stadicus.github.io/RaspiBolt/](https://archive.org/details/peri-fighter-ii-paparajote-edition)) 
 
 ## Galería
 
-Imágenes del proceso de creación del hack, en el orden en que se fueron generando: de las primeras a las últimas.
+###Imágenes del proceso de creación del hack, en el orden en que se fueron generando: de las primeras a las últimas.
 
-### hueco-nombre-seleccion
 
 Captura de la pantalla de selección con el hueco original del nombre (96 px, en verde) y el ancho que ocuparía RETROPERI con letras normales (128 px, en rojo).
 
