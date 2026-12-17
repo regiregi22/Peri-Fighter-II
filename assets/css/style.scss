@@ -8,17 +8,7 @@ body {
   background: #000;
 }
 
-/* Quitar la barra superior con el botón "View On GitHub" */
-#header {
-  display: none;
-}
-
-/* Quitar "Project maintained by..." y "Hosted on GitHub Pages — Theme by..." */
-#title .credits {
-  display: none;
-}
-
-/* Sin la barra superior, el hueco que dejaba el tema ya no hace falta */
+/* Sin la barra superior (quitada en _layouts/default.html), el hueco que dejaba el tema ya no hace falta */
 section {
   margin-top: 20px;
 }
