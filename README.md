@@ -11,12 +11,15 @@ Captura de la pantalla de selección con el hueco original del nombre (96 px, en
 
 <img src="Imagenes/hueco-nombre-seleccion.png" width="700" alt="hueco-nombre-seleccion">
 <br /> 
+
 ### Bocetos PERI
 
 Primeros bocetos del nombre PERI en las pantallas del juego donde aparecía RYU: 
 selección, pantalla VS y marcador del combate.
 
 <img src="Imagenes/Bocetos%20PERI.png" width="700" alt="Bocetos PERI">
+<br /> 
+<br /> 
 
 ### Bocetos PERI detalle
 
