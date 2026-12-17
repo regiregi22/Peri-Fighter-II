@@ -3,13 +3,14 @@ Enlace para jugar online o descargar la rom de MAME de [Peri Fighter II': Papara
 
 ## Galería
 
-###Imágenes del proceso de creación del hack, en el orden en que se fueron generando: de las primeras a las últimas.
+Imágenes del proceso de creación del hack, en el orden en que se fueron generando: de las primeras a las últimas.
 
+### Hueco en seleccion de jugador
 
 Captura de la pantalla de selección con el hueco original del nombre (96 px, en verde) y el ancho que ocuparía RETROPERI con letras normales (128 px, en rojo).
 
 <img src="Imagenes/hueco-nombre-seleccion.png" width="700" alt="hueco-nombre-seleccion">
-
+<br /> 
 ### Bocetos PERI
 
 Primeros bocetos del nombre PERI en las pantallas del juego donde aparecía RYU: 
