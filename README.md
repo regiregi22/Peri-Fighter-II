@@ -4,6 +4,9 @@ Enlace para jugar online o descargar la rom de MAME de [Peri Fighter II': Papara
 ## Galería
 
 Imágenes del proceso de creación del hack, en el orden en que se fueron generando: de las primeras a las últimas.
+<br /> 
+<br /> 
+
 
 ### Hueco en seleccion de jugador
 
