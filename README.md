@@ -11,6 +11,7 @@ Captura de la pantalla de selección con el hueco original del nombre (96 px, en
 
 <img src="Imagenes/hueco-nombre-seleccion.png" width="700" alt="hueco-nombre-seleccion">
 <br /> 
+<br /> 
 
 ### Bocetos PERI
 
