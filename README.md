@@ -1,7 +1,7 @@
 # Peri Fighter II': Paparajote Edition (Spain 261129)
 Enlace para jugar online o descargar la rom de MAME de [Peri Fighter II': Paparajote Edition (Spain 261129)](https://archive.org/details/peri-fighter-ii-paparajote-edition) 
 <br /> 
-
+<br /> 
 
 
 
