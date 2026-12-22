@@ -7,9 +7,10 @@ Enlace para jugar online o descargar la rom de MAME de [Peri Fighter II': Papara
 ## Pruebas de Calidad
 
 <img src="Imagenes/calidad.png" width="700" alt="Calidad">
+<br /> 
 
 ## Galería
-<br /> 
+
 
 ### Hueco en seleccion de jugador
 
