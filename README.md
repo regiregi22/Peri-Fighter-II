@@ -10,10 +10,6 @@ Enlace para jugar online o descargar la rom de MAME de [Peri Fighter II': Papara
 
 ## Galería
 
-Imágenes del proceso de creación del hack, en el orden en que se fueron generando: de las primeras a las últimas.
-<br /> 
-<br /> 
-
 ### Hueco en seleccion de jugador
 
 Captura de la pantalla de selección con el hueco original del nombre (96 px, en verde) y el ancho que ocuparía RETROPERI con letras normales (128 px, en rojo).
